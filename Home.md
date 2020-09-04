@@ -1,5 +1,6 @@
-## Initial Idea
-Quantum Break and adverse effects on Crypto Currency
+### Capstone Design  
 
-## Backup Idea
-SaaS Cloud Engineering
+## Topic Idea 
+***
+* [[Quantum Break and adverse effects on Crypto Currency]]
+* [[SaaS Cloud Engineering]]
