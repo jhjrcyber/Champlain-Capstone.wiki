@@ -2,4 +2,4 @@
 ***  
 ## Topic Idea 
 * [[Quantum Break and adverse effects on Crypto Currency]]
-* [[SaaS Cloud Engineering]]
+* [[Luxury to must have: Cloud Engineer]]
