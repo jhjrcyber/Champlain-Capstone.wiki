@@ -3,8 +3,10 @@
 ## RSA and Hashing  
   
 **RSA**  
+
 This asymmetry is based on the practical difficulty of factoring the product of two large prime numbers, the "factoring problem". A user of RSA creates and then publishes a public key based on two large prime numbers, along with an auxiliary value. The prime numbers must be kept secret. Anyone can use the public key to encrypt a message, but only someone with knowledge of the prime numbers can decode the message  
-![RSA](https://www.github.com/jhjrcyber/Champlain-Capstone/blob/master/RSA.pdf)
+  
+![examplersa](https://github.com/jhjrcyber/Champlain-Capstone/blob/master/RSA.pdf)
   
 **Hashing**  
   
