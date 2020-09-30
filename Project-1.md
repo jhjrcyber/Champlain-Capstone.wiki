@@ -23,6 +23,8 @@ There are other implementation such as padding to ensure that the message you ar
   
 **Hashing**  
   
+![Hash](https://github.com/jhjrcyber/Champlain-Capstone/blob/master/Hashing.png)  
+
 It is the process of converting an input of any length into a fixed sized string of text using the mathematical function. This means that any text, no matter how long it is can be converted into an array of number and letters through an algorithm. The message to be hashed is called the input, there is a hash function that turns the input into a Hash Value. There are a multitude different ways to hash such as: SHA, MD5, Tiger. Remember that all hash values are unique as such it is imposible to produce the same hash dispite having the same input but the same message will be the same value. 
 
 ## Shor's Algorithm  
