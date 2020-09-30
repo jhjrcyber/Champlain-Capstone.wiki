@@ -63,7 +63,22 @@ Period of 2^x mod 15 = 4
     
 ## Grover's Algorithm  
   
-## Action  
+  Another quantum algorithm that is used to search an usorted database with an _N_th amount of entries. Normally to do an unsorted database search it would take a Classical Computer O(N), time but Grover's takes O(√N) which is substantially faster. To have this in practice there a few steps to follow:  
+1. Initialize the system to the state |s\ranglele = \frac{1}{\sqrt{N}} \sum_x |x\ranglele  
+2. Perform the following "Grover iteration" r(N) times. The function r(N) is described below.  
+     a. Apply the operator Uω  
+     b. Apply the operator Us = 2∣s⟩le⟨les∣ − I.  
+3. Perform the measurement Ω. The measurement result will be λω with probability approaching 1 for N>>1. From λω, ω may be obtained.  
+  This is hard to demonstrate as I the person documenting this struggles with its application. However, it is easier to visualize the use of this algorithm by using an example. If you are to shuffle a deck of playing cards one could find a specific card and it's location in the deck. A classic computer goes by one by one in a linear seach. Grover is more like skimming the cards in the same process to find your answer.  
   
+## Correlation and Action  
+  Now that a basic idea is established of the concept of how we encode and two quantum alogrithms we must understand how they fit together. In real life data isnt just locked up once, something like RSA with the exchange of keys are normally hashed into smaller segments to further protect. However using these two algorithms it is indeed possible to weak/break these encryptions. RSA uses prime numbers which Shor's Algorithm is optimized to solve. Though a quantum computer would need equal part physical quibits to decrypt which could be in the realm of 1 million, the most we have today is around 100.  
+  Grover fits in with it's ability to gauge the potential state of your system. This would mean in a quantum theory that using it's superposition it could test multiple inputs simultaneously in rapid progress to find or guess you having a certain item and it increases its odds with every run.  
+  
+  What does this mean in the short term: well to the average Joe absolutly nothing, the ability to do this is still years away and worrying about this could lead to unneeded action. To those using RSA activily this does have an effect on you: you're data might be secure now but what about 10 years from now, it wouldn't be too hard and decrypt that. What I suggest is looking for an alternative encryption method. You have to find one that is quantum resistant as:  
+* BB84  
+* Lattice Based Encryption  
+* RLWE  
+_Note:_ Stuff like AES is still a valid choice as it is harder to crack. However Elliptic Curves are not and in some cases even proven to be worse agaisnt a quantum attack. 
 ## Problems  
 So I'm no coding expert and most the algorithms go over my head when listening/reading the explantions of why it works with Quantum, as such writing the example Shor's algorithm took more time than expected and I couldn't get a working python version of Grover's Algorithm to use as a demostration. It was also hard for me to find something to "demostrate" as this part of the project I was assigned the algorithm half and how that interacts with how we encrypt data: a big way of doing that would be to write down what I have learned for others to understand. 
