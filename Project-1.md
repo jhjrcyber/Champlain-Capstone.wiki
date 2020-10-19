@@ -76,7 +76,7 @@ Period of 2^x mod 15 = 4
   Grover fits in with it's ability to gauge the potential state of your system. This would mean in a quantum theory that using it's superposition it could test multiple inputs simultaneously in rapid progress to find or guess you having a certain item and it increases its odds with every run.  
   
   What does this mean in the short term: well to the average Joe absolutly nothing, the ability to do this is still years away and worrying about this could lead to unneeded action. To those using RSA activily this does have an effect on you: you're data might be secure now but what about 10 years from now, it wouldn't be too hard and decrypt that. What I suggest is looking for an alternative encryption method. You have to find one that is quantum resistant as:  
-* BB84  
+* [[BB84]]  
 * Lattice Based Encryption  
 * RLWE  
 _Note:_ Stuff like AES is still a valid choice as it is harder to crack. However Elliptic Curves are not and in some cases even proven to be worse agaisnt a quantum attack. 
