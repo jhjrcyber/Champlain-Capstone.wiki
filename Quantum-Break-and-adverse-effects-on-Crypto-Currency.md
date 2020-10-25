@@ -8,6 +8,9 @@ The Topic here was one suggested to me and I have personally taken an interest i
 ## Project Plan  
 * Milestones and Issues  
   * [[Topic Decomposition]]
-  * [[Project 1]]  
+  * [[Project 1]]
+  * [[Project 2]]
+  * [[Concerns]]  
+    
 * Documentation  
   * [[References]]
