@@ -5,6 +5,11 @@ Many Businesses say that their systems are ready for this "break" to happen but 
 
 The Topic here was one suggested to me and I have personally taken an interest into the world of Quantum Computing and how it's creation will have an impact on my future, and the possible work avenues that open up in response to it.  
   
+----------------------------  
+## Sprint 1:  
+- [ ] Sprint Update Feb 11 12:30-12:45 
+- [ ] Report Feb 22 2pm - 2:15  
+
 ## Project Plan  
 * Milestones and Issues  
   * [[Topic Decomposition]]
