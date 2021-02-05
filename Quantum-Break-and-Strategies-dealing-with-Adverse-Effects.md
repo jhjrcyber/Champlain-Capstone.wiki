@@ -7,8 +7,7 @@ The Topic here was one suggested to me and I have personally taken an interest i
   
 ----------------------------  
 ## Sprint 1:  
-- [ ] Sprint Update Feb 11 12:30-12:45 
-- [ ] Report Feb 22 2pm - 2:15  
+* [[Overview]]
 
 ## Project Plan  
 * Milestones and Issues  
