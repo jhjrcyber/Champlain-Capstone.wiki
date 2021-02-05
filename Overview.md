@@ -12,4 +12,4 @@ This sprint is all about laying the ground work for my next two sprints. This in
 - [ ] Potentially find a co-write/partner for future sprints  
   
 ## Tasks:  
-[https://github.com/jhjrcyber/Champlain-Capstone/issues](List of Tasks)
+[List of Tasks](https://github.com/jhjrcyber/Champlain-Capstone/issues)
