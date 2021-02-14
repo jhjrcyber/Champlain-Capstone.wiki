@@ -1,5 +1,5 @@
 ## Meetings:  
-- [ ] Sprint Update Feb 11 12:30-12:45 
+- [X] Sprint Update Feb 11 12:30-12:45 
 - [ ] Report Feb 22 2pm - 2:15  
   
 ## Sprint #1 Statement:  
