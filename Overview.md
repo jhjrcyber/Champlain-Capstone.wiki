@@ -7,7 +7,7 @@ This sprint is all about laying the ground work for my next two sprints. This in
   
 ## Objectives:  
 - [ ] Table of Context
-- [ ] Define Common Terms
+- [ ] Creating an indepth Bibliography
 - [ ] Reach out for interviews
 - [ ] Potentially find a co-write/partner for future sprints  
   
